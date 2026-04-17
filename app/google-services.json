@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "655908884405",
+    "project_id": "project-groovey",
+    "storage_bucket": "project-groovey.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:655908884405:android:870bc3ef3c96f51183d3fc",
+        "android_client_info": {
+          "package_name": "com.hapi.project_groove"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDSP3-LJneJJLWt4yLzOa3pAsh_X4nhqeM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

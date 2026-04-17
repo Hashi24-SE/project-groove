@@ -1,0 +1,52 @@
+<resources>
+
+    <string name="url">https://magpie-better-phoenix.ngrok-free.app/ImageUpload/</string>
+
+    <string name="app_name">Groovey</string>
+    <string name="text1">Username or Email</string>
+    <string name="text2">Password</string>
+    <string name="text3">Name</string>
+    <string name="text4">Email Address</string>
+    <string name="text5">Log In</string>
+    <string name="text6">create account</string>
+    <string name="text7">Register</string>
+    <string name="text8">already have an account</string>
+    <string name="text9">Home</string>
+    <string name="text10">Admin Log In</string>
+    <string name="text11">Add Vinyl Records</string>
+    <string name="text12">Manage Records</string>
+    <string name="text13">Manage Users</string>
+
+
+    <string name="txt11">Add Records</string>
+    <string name="txt1">Artist</string>
+    <string name="txt2">Genre</string>
+    <string name="txt3">Title</string>
+    <string name="txt4">Description</string>
+    <string name="txt5">Size</string>
+    <string name="txt6">Release Date</string>
+    <string name="txt7">Price</string>
+    <string name="txt8">Quantity</string>
+    <string name="txt9">Status</string>
+    <string name="txt10">Add Record</string>
+    <string name="txt12">Buy Now</string>
+    <string name="txt13">Save Profile</string>
+
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="title_activity_navigation">Navigation</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_header_title">Android Studio</string>
+    <string name="nav_header_subtitle">android.studio@android.com</string>
+    <string name="nav_header_desc">Navigation header</string>
+    <string name="action_settings">Settings</string>
+    <string name="sign_out">Sign Out</string>
+
+    <string name="menu_home">Home</string>
+    <string name="menu_contact">Contact Us</string>
+    <string name="menu_gallery">Gallery</string>
+    <string name="menu_order">Orders</string>
+    <string name="title_activity_home">HomeActivity</string>
+
+</resources>

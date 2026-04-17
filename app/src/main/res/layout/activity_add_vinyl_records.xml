@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/addProduct"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+
+    tools:context=".AddVinylRecordsActivity">
+
+    <ScrollView
+        android:id="@+id/scrollView2"
+        android:layout_width="367dp"
+        android:layout_height="680dp"
+        android:layout_marginStart="24dp"
+        android:layout_marginTop="32dp"
+        android:layout_marginEnd="24dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <LinearLayout
+            android:id="@+id/addLinearLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!--            Artist with auto complete-->
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/txt1">
+
+                <AutoCompleteTextView
+                    android:id="@+id/artistACT"
+                    android:layout_width="match_parent"
+                    android:layout_height="42dp"
+                    android:layout_weight="5"
+                    android:fontFamily="@font/abel_regular"
+                    android:paddingStart="16dp"
+                    android:textAlignment="textStart"
+                    android:typeface="normal" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!--            Genre with auto complete-->
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="16dp"
+                android:layout_weight="5" />
+
+            <TextView
+                android:id="@+id/textView7"
+                android:layout_width="79dp"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/abel_regular"
+                android:text="Genre"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <Spinner
+                android:id="@+id/genreSpinner"
+                android:layout_width="match_parent"
+                android:layout_height="47dp" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/txt2" />
+
+            <!--             Title-->
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/txt3">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/addProductTitle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/abel_regular" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!--             Description-->
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/txt4">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/addProductDescription"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/abel_regular"
+                    android:maxLines="4" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!--            Released_date-->
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/txt6">
+
+                <Space
+                    android:layout_width="match_parent"
+                    android:layout_height="16dp"
+                    android:layout_weight="5" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!--            Size-->
+            <TextView
+                android:layout_width="41dp"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/abel_regular"
+                android:paddingTop="8dp"
+                android:text="@string/txt5"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <Spinner
+                android:id="@+id/addProductSpinnerSize"
+                android:layout_width="match_parent"
+                android:layout_height="38dp" />
+
+            <!--            Price-->
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/txt7">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/addProductPrice"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/abel_regular"
+                    android:inputType="numberDecimal" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!--            Quantity-->
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/txt8">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/addProductQty"
+                    android:layout_width="match_parent"
+                    android:layout_height="55dp"
+                    android:fontFamily="@font/abel_regular" />
+
+                <Space
+                    android:layout_width="match_parent"
+                    android:layout_height="12dp"
+                    android:layout_weight="1" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!--            Status Spinner-->
+
+            <!--            Add Record Button-->
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="24dp" />
+
+            <Button
+                android:id="@+id/addProductImageButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:backgroundTint="#E0DB9D78"
+                android:fontFamily="@font/abel_regular"
+                android:text="Add Image"
+                android:textColor="@color/black"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/buttonAddRecord"
+                android:layout_width="match_parent"
+                android:layout_height="62dp"
+                android:backgroundTint="@color/orange"
+                android:fontFamily="@font/abel_regular"
+                android:text="@string/txt10"
+                android:textColor="@color/color1"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
